@@ -141,6 +141,8 @@ MultiPic היא **תוכנה חינמית (Freeware)**: חינם לשימוש, �
 © 2026 אבינעם הולצר. כל הזכויות שמורות.
 abh2015@gmail.com
 
+[מדיניות פרטיות](PRIVACY.md)
+
 </div>
 
 ---
@@ -285,3 +287,5 @@ Full text: [LICENSE.txt](LICENSE.txt). The program includes open-source componen
 
 © 2026 Avinoam Holzer. All rights reserved.
 abh2015@gmail.com
+
+[Privacy policy](PRIVACY.md)
