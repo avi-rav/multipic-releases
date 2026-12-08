@@ -4,7 +4,7 @@
 
 **סדר בספריית התמונות, הסרטונים והמוזיקה שלך: מוצאת קבצים כפולים, תמונות דומות ומיותרות, ומאפשרת לפנות מקום בבטחה.**
 
-**[⬇ הורדת MultiPic (חינם, ל-Windows)](https://github.com/avi-rav/multipic-releases/releases/latest/download/MultiPic-Setup.exe)**
+**[⬇ הורדת MultiPic (חינם, ל-Windows)](https://github.com/avi-rav/multipic-releases/releases/latest/download/MultiPic-Setup.exe)** · **[או מ-Microsoft Store](https://apps.microsoft.com/detail/9P6VK3WJ8DBR)**
 
 > 🔒 **עובדת בלי אינטרנט.** הקבצים שלך לא יוצאים מהמחשב, ושום מידע לא נשלח לשום מקום.
 >
@@ -103,7 +103,8 @@
 ### ועוד
 - **יומן מחיקות:** כל מה שנמחק נרשם, עם המקום שבו הוא היה והעותק שנשאר. אפשר לייצא לאקסל (CSV).
 - **סריקה חוזרת מהירה:** בפעם הבאה נבדקים רק קבצים חדשים או כאלה שהשתנו.
-- **עברית ואנגלית.**
+- **העתקה מטלפון, נגן או מצלמה:** מכשיר שמחובר למחשב בכבל USB מופיע בתוכנה. מעתיקים ממנו את התמונות, הסרטונים והמוזיקה לתיקייה במחשב וסורקים אותם. במכשיר עצמו שום דבר לא נמחק ולא משתנה.
+- **עברית ואנגלית:** התוכנה נפתחת בשפה של Windows, ואפשר להחליף בכפתור שבראש החלון.
 - **בוחרים מה לסרוק:** תמונות, סרטונים ומוזיקה, בכל צירוף.
 - סוגי קבצים: תמונות JPG, PNG, HEIC (אייפון), WEBP, GIF, BMP, TIFF. סרטונים MP4, MOV, M4V, AVI, MKV, WMV, 3GP, MTS, M2TS, MPG, MPEG, WEBM. מוזיקה MP3, FLAC, M4A, AAC, WAV, OGG, OPUS, WMA, AIFF.
 
@@ -118,11 +119,15 @@
 
 ## התקנה
 
+**מ-Microsoft Store:** [MultiPic בחנות](https://apps.microsoft.com/detail/9P6VK3WJ8DBR). ההתקנה והעדכונים אוטומטיים, בלי אזהרות של Windows.
+
+**או מכאן:**
+
 1. מורידים את [`MultiPic-Setup.exe`](https://github.com/avi-rav/multipic-releases/releases/latest/download/MultiPic-Setup.exe) ומפעילים. לא נדרשות הרשאות מנהל.
 2. אם מופיעה אזהרה של Windows ("Windows protected your PC"), לוחצים **More info** ואז **Run anyway**. האזהרה מופיעה כי התוכנה לא חתומה דיגיטלית.
 3. התוכנה נפתחת בחלון משלה (לא בדפדפן) ומופיעה בתפריט התחל. סגירת החלון סוגרת את התוכנה.
 
-גרסה חדשה מותקנת מעל הקודמת, וכל המידע נשמר. רשימת השינויים בכל גרסה: [דף הגרסאות](https://github.com/avi-rav/multipic-releases/releases).
+גרסה חדשה מותקנת מעל הקודמת, וכל המידע נשמר. הגרסה מהחנות והגרסה מכאן נפרדות, ולכל אחת המידע שלה. רשימת השינויים בכל גרסה: [דף הגרסאות](https://github.com/avi-rav/multipic-releases/releases).
 דרישות: Windows 10 או 11, 64 ביט.
 
 ## רישיון
@@ -151,7 +156,7 @@ abh2015@gmail.com
 
 **Tidy up your photos, videos and music: MultiPic finds duplicate files, similar and unneeded photos, and helps you free up space safely.**
 
-**[⬇ Download MultiPic (free, for Windows)](https://github.com/avi-rav/multipic-releases/releases/latest/download/MultiPic-Setup.exe)**
+**[⬇ Download MultiPic (free, for Windows)](https://github.com/avi-rav/multipic-releases/releases/latest/download/MultiPic-Setup.exe)** · **[or from the Microsoft Store](https://apps.microsoft.com/detail/9P6VK3WJ8DBR)**
 
 > 🔒 **Works offline.** Your files never leave your computer, and no data is sent anywhere.
 >
@@ -250,7 +255,8 @@ All your songs in one list, searched by title, artist, album or file name, and f
 ### And more
 - **Deletion log:** everything deleted is recorded, with where it was and which copy stayed. Export it to Excel (CSV).
 - **Fast rescans:** next time, only new or changed files are checked.
-- **Hebrew and English.**
+- **Copy from a phone, player or camera:** a device connected by USB shows up in MultiPic. Copy its photos, videos and music to a folder on your computer and scan them. Nothing on the device is deleted or changed.
+- **Hebrew and English:** MultiPic opens in the language of Windows, and the button at the top of the window switches it.
 - **Choose what to scan:** photos, videos and music, in any combination.
 - File types: photos JPG, PNG, HEIC (iPhone), WEBP, GIF, BMP, TIFF; videos MP4, MOV, M4V, AVI, MKV, WMV, 3GP, MTS, M2TS, MPG, MPEG, WEBM; music MP3, FLAC, M4A, AAC, WAV, OGG, OPUS, WMA, AIFF.
 
@@ -265,11 +271,15 @@ All your songs in one list, searched by title, artist, album or file name, and f
 
 ## Installation
 
+**From the Microsoft Store:** [MultiPic in the Store](https://apps.microsoft.com/detail/9P6VK3WJ8DBR). Installs and updates automatically, with no Windows warnings.
+
+**Or from here:**
+
 1. Download [`MultiPic-Setup.exe`](https://github.com/avi-rav/multipic-releases/releases/latest/download/MultiPic-Setup.exe) and run it. No administrator rights are needed.
 2. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. The warning appears because the program is not digitally signed.
 3. MultiPic opens in a window of its own (not in your browser) and is added to the Start menu. Closing the window closes the program.
 
-A new version installs over the old one and keeps your data. What changed in each version: [Releases](https://github.com/avi-rav/multipic-releases/releases).
+A new version installs over the old one and keeps your data. The Store version and this one are separate, each with its own data. What changed in each version: [Releases](https://github.com/avi-rav/multipic-releases/releases).
 Requirements: Windows 10 or 11, 64-bit.
 
 ## Licence
