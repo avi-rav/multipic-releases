@@ -91,8 +91,9 @@
 אפשר לסנן את גלריית התמונות לפי **אדם**. בחלון "אנשים…" לוחצים "חפש פנים בתמונות": התוכנה מוצאת את הפנים בתמונות ומקבצת פנים דומות לאדם אחד. החיפוש עובר על כל התמונות ולכן לוקח זמן, ואפשר לעצור אותו ולהמשיך אחר כך.
 
 - **הכול במחשב שלך:** זיהוי הפנים משתמש במודלי AI קטנים שמותקנים עם התוכנה ורצים רק במחשב שלך, בלי אינטרנט. הוא רץ רק כשמבקשים, ואפשר למחוק את כל נתוני הפנים בכל עת.
-- **שמות ומיזוג:** נותנים שם לכל אדם, ואם אותו אדם זוהה כשני אנשים, ממזגים אותם. בשדה "אדם" בגלריה אפשר גם להקליד כדי לחפש.
+- **שמות ומיזוג:** נותנים שם לכל אדם, ואם אותו אדם זוהה כשני אנשים, ממזגים אותם. בחלון "אנשים…" ובשדה "אדם" בגלריה אפשר לחפש אדם לפי שם.
 - **תיקון טעויות:** מעבירים פנים לאדם אחר, לאדם חדש, או לאדם חדש בשם שמקלידים במקום. מה שזוהה ואינו פנים כלל אפשר להסיר. תמונה שמופיעה אצל אדם שלא נמצא בה מתקנים ישר מהגלריה, ומסגרת מסמנת על אילו פנים מדובר.
+- **רענון זיהוי הפנים:** אחרי שמוציאים מאדם פנים של מישהו אחר, "רענן זיהוי פנים" בודק שוב את האדם הזה (או את כולם) ומוציא ממנו גם שאר הפנים שלא שייכות לו. מה שתוקן ביד לא זז.
 - **אפשר לבטל:** אחרי כל תיקון יש כפתור "בטל", ופנים שהוסרו בטעות אפשר להחזיר אחר כך.
 
 > ⚠ **הקיבוץ לאנשים הוא הערכה.** כדאי לעבור על הרשימה, לתת שמות ולמזג. זיהוי הפנים אף פעם לא משנה או מוחק תמונות.
@@ -243,8 +244,9 @@ All your photos in one place, and on a separate tab all your videos, sorted by t
 The photo gallery can be filtered by **person**. In "People…", click "Search photos for faces": MultiPic finds the faces in your photos and groups similar ones as one person. The search goes through all the photos, so it takes a while, and it can be stopped and resumed later.
 
 - **Everything stays on your computer:** face recognition uses small AI models that are installed with the program and run only on your computer, offline. It runs only when you ask, and all face data can be deleted at any time.
-- **Names and merging:** name each person, and if one person was recognised as two, merge them. In the gallery's "Person" field you can also type to search.
+- **Names and merging:** name each person, and if one person was recognised as two, merge them. In "People…" and in the gallery's "Person" field you can search for a person by name.
 - **Fixing mistakes:** move faces to another person, to a new person, or to a new person named on the spot. Anything recognised that is not a face can be removed. A photo shown under someone who is not in it is fixed right from the gallery, with a frame marking which face is meant.
+- **Refreshing face recognition:** after taking someone else's faces out of a person, "Refresh face recognition" checks that person (or everyone) again and takes out the other faces that do not belong. What was fixed by hand stays put.
 - **Undo:** every fix can be undone, and faces removed by mistake can be restored later.
 
 > ⚠ **Grouping into people is an estimate.** Review the list, add names and merge where needed. Face recognition never changes or deletes your photos.
